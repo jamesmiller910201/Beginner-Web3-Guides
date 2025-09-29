@@ -1,2 +1,15 @@
-# Beginner-Web3-Guides
-Beginner-Web3-Guides
+# Beginner Web3 Guides and Cheatsheets (Web3 新手入门指南)
+
+本仓库致力于为 Web3 新手提供简洁、易懂的入门教程和备忘清单（Cheatsheets）。
+
+本仓库旨在：
+1. 简化复杂概念，方便新手快速上手撸毛或部署合约。
+2. 收集社区中高质量的零基础学习资源。
+
+---
+
+## 📚 查看每日新手资源
+
+所有最新的指南和教程链接都记录在以下文件中：
+
+**👉 点击这里查看 [LINKS.md](./LINKS.md)**
